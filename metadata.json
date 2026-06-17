@@ -1,0 +1,6 @@
+{
+  "name": "Leaf",
+  "description": "Premium Padayal No Oil No Boil Restaurant management and dining app. Experience the pure wellness of natural uncooked organic food, make reservations, explore our natural menu, read health tips, and access role-based admin tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
